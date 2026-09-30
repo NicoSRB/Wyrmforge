@@ -7,4 +7,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Wyrmforge.Core\Wyrmforge.Core.csproj" />
+  </ItemGroup>
+
 </Project>
