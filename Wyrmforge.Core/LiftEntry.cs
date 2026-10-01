@@ -7,6 +7,7 @@
        public int Reps { get; set; }
        public decimal? RPE { get; set; }
        public DateOnly Date { get; set; }
+       public decimal Volume { get; set; }
 
 
         public LiftEntry(LiftType liftType, decimal weight, int reps, decimal? rpe, DateOnly date)
@@ -16,6 +17,8 @@
             Reps = reps;
             RPE = rpe;
             Date = date;
+            Volume = weight * reps; 
+
         }
 
     }
